@@ -257,11 +257,11 @@ document.addEventListener('click', function(e) {
               </td>
               <td>
                 <div style="display:flex;gap:4px">
-                  <button class="btn btn-ghost btn-xs" onclick="editUser(<?= $u['id'] ?>, '<?= addslashes($u['name']) ?>', '<?= addslashes($u['email']) ?>', '<?= $u['role'] ?>')">✏️</button>
+                  <button class="btn btn-ghost btn-xs" onclick="editUser(<?= $u['id'] ?>, '<?= addslashes($u['name']) ?>', '<?= addslashes($u['email']) ?>', '<?= $u['role'] ?>')">Edit</button>
                   <?php if ($u['id'] != $_SESSION['user_id']): ?>
                     <form method="POST" action="" style="display:inline" onsubmit="return confirm('Delete this user and all their data?')">
                       <input type="hidden" name="delete_user_id" value="<?= $u['id'] ?>">
-                      <button type="submit" class="btn btn-danger btn-xs">🗑️</button>
+                      <button type="submit" class="btn btn-danger btn-xs">Delete</button>
                     </form>
                   <?php endif; ?>
                 </div>
