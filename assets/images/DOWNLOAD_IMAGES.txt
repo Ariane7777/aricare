@@ -1,0 +1,33 @@
+============================================
+  AriCare v2 — Image Download Instructions
+============================================
+
+Download these FREE images and save them in:
+  aricare2/assets/images/
+
+-----------------------------------------------
+1. hero.jpg  (Homepage hero — pills/medicines)
+   URL: https://images.pexels.com/photos/159211/headache-pain-pills-medication-159211.jpeg?w=600
+
+2. login.jpg  (Login page — doctor/health)
+   URL: https://images.pexels.com/photos/4386467/pexels-photo-4386467.jpeg?w=600
+
+3. about.jpg  (About page — medicine/health)
+   URL: https://images.pexels.com/photos/3683074/pexels-photo-3683074.jpeg?w=600
+
+4. about2.jpg  (About page section 2 — schedule)
+   URL: https://images.pexels.com/photos/4021775/pexels-photo-4021775.jpeg?w=600
+
+5. empty.png  (Empty state — simple clean image)
+   URL: https://images.pexels.com/photos/7176026/pexels-photo-7176026.jpeg?w=400
+
+-----------------------------------------------
+HOW TO DOWNLOAD (Easy method):
+1. Open each URL in your browser
+2. Right-click on the image
+3. Click "Save image as..."
+4. Save with the exact filename shown above
+5. Put all files in: aricare2/assets/images/
+
+All images are FREE from Pexels.com (no copyright issues)
+============================================
